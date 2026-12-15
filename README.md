@@ -1,5 +1,11 @@
 > ⚠️ **PROYECTO MIGRADO** → continúa en **[alicelabs-llc/vigia-ml](https://github.com/alicelabs-llc/vigia-ml)** · Demo: https://vigia.alicelabs.site
 
+## Una prueba rápida de VIGÍA ML
+
+Abre la [demo de la consola](https://vigia.alicelabs.site) o mira [el panel de diagnóstico](docs/diagnostico-ml.png). Prueba un escenario sintético y compara tres señales distintas: proyección, anomalía y diagnóstico. La consola permite ver cómo evoluciona cada una mientras se entrena el modelo en el navegador.
+
+Esta copia personal conserva el historial. Si quieres seguir el desarrollo o guardar el proyecto con una estrella, usa [el repositorio activo de AliceLabs](https://github.com/alicelabs-llc/vigia-ml). La demo no sustituye un sistema operativo de campo ni valida decisiones sobre pozos reales.
+
 <div align="center">
 
 # VIGÍA ML
